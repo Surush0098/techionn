@@ -6497,3 +6497,4 @@ https://www.zoomit.ir/aviation-aerospace/469784-ukraine-wants-build-own-satellit
 https://www.zoomit.ir/business/469700-ai-agents-replace-firm-staff/|پشت‌صحنه ساخت یک شرکت تک‌نفره با چهار عامل هوش مصنوعی!
 https://www.zoomit.ir/robotics-smart-machines/469708-smart-rescue-drone-lifebuoy/|پهپاد هوشمندی که پیش از نیروهای امدادی به قربانیان می‌رسد
 https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/|The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup
+https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix|An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix

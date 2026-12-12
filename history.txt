@@ -6503,3 +6503,4 @@ https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-aud
 https://www.zoomit.ir/ai-articles/472934-openai-gpt-6-3-astra-announced/|هوش مصنوعی GPT-6.3 Astra معرفی شد؛ پرچمدار تمام‌عیاری که مستقیماً می‌بیند و می‌شنود
 https://www.zoomit.ir/ai-articles/472889-anthropic-halts-model-7-rollout/|خطر تکثیر مخفیانه‌ی هوش مصنوعی؛ آنتروپیک از ضعف سیستم‌های نظارتی خود خبر داد
 https://yourstory.com/2026/12/deeptech-different-investment-playbook-vcs-revenue-valuations|Why DeepTech needs a different investment playbook: What VCs look for beyond revenue and valuations
+https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control|Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%

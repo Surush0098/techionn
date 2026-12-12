@@ -6505,3 +6505,4 @@ https://www.zoomit.ir/ai-articles/472889-anthropic-halts-model-7-rollout/|خطر
 https://yourstory.com/2026/12/deeptech-different-investment-playbook-vcs-revenue-valuations|Why DeepTech needs a different investment playbook: What VCs look for beyond revenue and valuations
 https://yourstory.com/2026/12/navi-ipo-sachin-bansal-firmly-in-control|Navi IPO: Sachin Bansal firmly in control; Panchayat maker TVF’s profit jumps 40%
 https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/|Google may have paused its work with data labeling startup Mercor
+https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/|OpenAI reportedly sees major revenue slowdown

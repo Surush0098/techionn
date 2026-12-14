@@ -6523,3 +6523,4 @@ https://techcabal.com/2026/12/14/how-accion-ventures-thinks-about-africa-i/|How 
 https://techcabal.com/2026/12/14/the-next-wave-nigerias-fintechs-are-getting-hacked/|The Next Wave: Nigeria’s fintechs are getting hacked
 https://startup360.ir/linkedin-ceo-job-interview-prediction-2027/|پیش‌بینی مدیرعامل لینکدین از مهم‌ترین سوال مصاحبه‌های شغلی در سال ۲۰۲۷
 https://ecomotive.ir/1405/09/23/%d8%b2%d8%b1%da%af%d8%b1%d8%aa%da%a9-%d8%a8%d8%a7-%d9%87%d8%af%d9%81-%d9%88%d8%b1%d9%88%d8%af-%d8%b7%d9%84%d8%a7%d9%81%d8%b1%d9%88%d8%b4%db%8c%d9%87%d8%a7%db%8c-%d8%b3%d9%86%d8%aa%db%8c/|زرگرتک با هدف ورود طلافروشی‌های سنتی به بازار دیجیتال رونمایی شد
+https://www.zoomit.ir/software-news/473026-cosmopolitan-libc-cross-platform-portable-executable/|یک فایل اجرایی برای ویندوز، لینوکس و مک؛ پروژه هیجان‌انگیز Cosmopolitan مرز میان پلتفرم‌ها را کمرنگ می‌کند

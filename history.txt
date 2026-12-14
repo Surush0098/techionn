@@ -6514,3 +6514,4 @@ https://www.zoomit.ir/ai-articles/472949-google-synthid-c2pa-support/|شناسا
 https://www.zoomit.ir/health-medical/472905-cambridge-radar-ai-kidney-tumor-detection/|هوش مصنوعی کمبریج تومورهای کلیه را بهتر از رادیولوژیست‌ها تشخیص داد
 https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk|AI-generated pipelines can pass a demo and still put production data at risk
 https://yourstory.com/2026/12/woman-entrepreneur-rethinking-pregnancy-nutrition-plusplus-lifesciences|This woman entrepreneur is rethinking pregnancy nutrition with PlusPlus Lifesciences
+https://yourstory.com/2026/12/blinkit-ambulance-response-time-non-emergency-charges-india|Blinkit Ambulance and the 10-minute target: what it takes to get there

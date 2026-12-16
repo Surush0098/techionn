@@ -6554,3 +6554,4 @@ https://www.zoomit.ir/ai-articles/473231-anthropic-jack-clark-ai-singularity/|آ
 https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/|Cognition acquires Zellic, its second cyber acquisition in as many months
 https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/|Ramp’s valuation nearly doubles in 6 months with $3B raise
 https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours|Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours
+https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping|MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform

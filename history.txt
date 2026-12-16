@@ -6557,3 +6557,4 @@ https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-
 https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping|MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform
 https://startup360.ir/eu-quality-jobs-act-algorithmic-worker-dismissal-ban/|اتحادیه اروپا به‌دنبال ممنوعیت اخراج کارکنان با الگوریتم‌هاست
 https://www.zoomit.ir/ai-articles/473303-openai-chatgpt-ai-agents-2027-strategy/|از خرید اینترنتی تا رزرو سفر؛ برنامه بزرگ اوپن‌ای‌آی برای چت‌جی‌پی‌تی
+https://www.zoomit.ir/security/473297-google-gemini-titanium-cybersecurity-ai-model/|دسترسی عمومی ممنوع؛ گوگل از هوش مصنوعی امنیتی «جمنای تیتانیوم» رونمایی کرد

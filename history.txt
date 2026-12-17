@@ -6583,3 +6583,4 @@ https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-
 https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/|Lovable now lets you vibe-code native iOS and Android apps
 https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/|Meta’s Muse wants to be the voice of your app
 https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/|Claude will now let you trigger tasks and write emails by voice
+https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/|Pocket says it has sold 600k devices as it preps to launch an agent for work automation

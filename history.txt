@@ -6559,3 +6559,4 @@ https://startup360.ir/eu-quality-jobs-act-algorithmic-worker-dismissal-ban/|ات
 https://www.zoomit.ir/ai-articles/473303-openai-chatgpt-ai-agents-2027-strategy/|از خرید اینترنتی تا رزرو سفر؛ برنامه بزرگ اوپن‌ای‌آی برای چت‌جی‌پی‌تی
 https://www.zoomit.ir/security/473297-google-gemini-titanium-cybersecurity-ai-model/|دسترسی عمومی ممنوع؛ گوگل از هوش مصنوعی امنیتی «جمنای تیتانیوم» رونمایی کرد
 https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/|Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
+https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/|Google launches Titanium, its first dedicated frontier cyber model

@@ -6585,3 +6585,4 @@ https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/|
 https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/|Claude will now let you trigger tasks and write emails by voice
 https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/|Pocket says it has sold 600k devices as it preps to launch an agent for work automation
 https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/|Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s
+https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/|AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI

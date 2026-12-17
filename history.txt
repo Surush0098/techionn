@@ -6582,3 +6582,4 @@ https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac
 https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/|Mistral takes aim at China’s open AI dominance with two new models
 https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/|Lovable now lets you vibe-code native iOS and Android apps
 https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/|Meta’s Muse wants to be the voice of your app
+https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/|Claude will now let you trigger tasks and write emails by voice

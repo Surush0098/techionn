@@ -6611,3 +6611,4 @@ https://www.zoomit.ir/ai-articles/473329-ai-smartphone-3d-scanning-breakthrough/
 https://www.zoomit.ir/ai-articles/473387-thinking-machines-launches-inkling-interaction/|هوش مصنوعی جدید میرا موراتی هم‌زمان گوش می‌دهد، حرف می‌زند و کار می‌کند
 https://www.zoomit.ir/health-medical/473355-moderna-merck-bladder-cancer-vaccine-trial/|موفقیت تازه‌ واکسن سرطان مدرنا، ۲۰ میلیارد دلار به ارزش این شرکت افزود
 https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second|Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second
+https://startup360.ir/google-gemini-helium-ai-model-performance-pricing/|گوگل مدل هوش مصنوعی جمنای هلیوم را معرفی کرد

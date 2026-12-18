@@ -6612,3 +6612,4 @@ https://www.zoomit.ir/ai-articles/473387-thinking-machines-launches-inkling-inte
 https://www.zoomit.ir/health-medical/473355-moderna-merck-bladder-cancer-vaccine-trial/|موفقیت تازه‌ واکسن سرطان مدرنا، ۲۰ میلیارد دلار به ارزش این شرکت افزود
 https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second|Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second
 https://startup360.ir/google-gemini-helium-ai-model-performance-pricing/|گوگل مدل هوش مصنوعی جمنای هلیوم را معرفی کرد
+https://www.zoomit.ir/ai-articles/473410-openai-gpt-live-1-2-real-time-video/|رونمایی GPT-Live-1.2؛ چت‌جی‌پی‌تی حالا همزمان می‌بیند، می‌شنود و صحبت می‌کند

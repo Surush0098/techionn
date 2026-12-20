@@ -6634,3 +6634,4 @@ https://www.zoomit.ir/iran-news/473476-hosin-logistics-digital-transformation/|�
 https://www.zoomit.ir/ai-articles/473480-anthropic-rattle-programming-language/|آنتروپیک زبان برنامه‌نویسی Rattle را با الهام از Rust معرفی کرد
 https://startup360.ir/amazon-vistra-pennsylvania-nuclear-reactors-ai-power/|آمازون قصد دارد در ساخت ۱۲ رآکتور هسته‌ای سرمایه‌گذاری کند
 https://www.zoomit.ir/car/473433-spyker-first-crypto-car-sale/|در اتفاقی بی‌سابقه، ابرخودرو ۸۰۰ اسب بخاری اسپایکر با پرداخت رمزارز خریداری شد
+https://www.zoomit.ir/ai-articles/473422-meta-muse-ai-ad-targeting/|چت‌هایتان با هوش مصنوعی متا ممکن است به تبلیغات اینستاگرام تبدیل شوند

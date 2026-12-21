@@ -6654,3 +6654,4 @@ https://www.zoomit.ir/health-medical/473456-fda-approves-novo-nordisk-glemway-we
 https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts|How to cut AI agent costs without switching models or renegotiating contracts
 https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs|Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs
 https://www.zoomit.ir/ai-articles/473467-mistral-5-flash-nano-released/|جنگ مدل‌های زبانی؛ Mistral AI در پلتفرم Arena رتبه اول را از OpenAI ربود
+https://www.zoomit.ir/ai-articles/473465-microsoft-copilot-growth-slows-sharply/|مایکروسافت حتی با اشتراک یک دلاری کوپایلت برای جذب مشتری به مشکل خورده است

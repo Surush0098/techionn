@@ -6662,3 +6662,4 @@ https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset|Indian IT in 2026: AI
 https://yourstory.com/2026/12/satya-nadella-warns-permanent-ai-tax-on-businesses-proposes-cybersecurity-reset|Satya Nadella warns of a permanent ‘AI tax’ on businesses, proposes cybersecurity reset
 https://www.zoomit.ir/pr/473501-melli-game-60fps-cloud-gaming/|بازی با تصویر ۶۰ فریم روی کامپیوتر معمولی؛ ملی گیم بدون دانلود و نصب خود بازی
 https://www.zoomit.ir/ai-articles/473561-microsoft-ai-ceo-uses-claude/|حتی رئیس تیم هوش مصنوعی مایکروسافت هم از کلاد استفاده می‌کند!
+https://www.zoomit.ir/ai-articles/473539-openai-eim1-unexpected-ai-behavior/|هوش مصنوعی اوپن‌ای‌آی به‌صورت خودسرانه ازدواج مجازی کرد و برای خودش «دختر» ساخت

@@ -6677,3 +6677,4 @@ https://www.zoomit.ir/iran-news/473580-digital-rial-medicine-credit-line/|ورو
 https://www.zoomit.ir/tech/473515-intel-neural-texture-compression/|اینتل راهی برای کاهش بیش از ۹۰ درصدی حجم بافت‌های خام گرافیکی پیدا کرد
 https://www.zoomit.ir/ai-articles/473585-openai-voyager-early-model-access/|خالق ChatGPT مدل‌های منتشرنشده‌اش را در اختیار «مشتریان منتخب» قرار می‌دهد
 https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/|OpenAI is loosening restrictions on its models for cybersecurity pros
+https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models|Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models

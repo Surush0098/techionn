@@ -6676,3 +6676,4 @@ https://ecomotive.ir/1405/09/30/%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d9%85%d8%a7%d9%8
 https://www.zoomit.ir/iran-news/473580-digital-rial-medicine-credit-line/|ورود ریال دیجیتال به بازار کالاهای اساسی و دارو؛ بانک مرکزی سازوکار جدید واردات را اعلام کرد
 https://www.zoomit.ir/tech/473515-intel-neural-texture-compression/|اینتل راهی برای کاهش بیش از ۹۰ درصدی حجم بافت‌های خام گرافیکی پیدا کرد
 https://www.zoomit.ir/ai-articles/473585-openai-voyager-early-model-access/|خالق ChatGPT مدل‌های منتشرنشده‌اش را در اختیار «مشتریان منتخب» قرار می‌دهد
+https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/|OpenAI is loosening restrictions on its models for cybersecurity pros

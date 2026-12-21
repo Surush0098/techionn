@@ -6668,3 +6668,4 @@ https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-
 https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/|AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out
 https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/|OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots
 https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/|As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity
+https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/|Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers

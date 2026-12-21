@@ -6670,3 +6670,4 @@ https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-spee
 https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/|As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity
 https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/|Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers
 https://startup360.ir/meta-cto-ai-agents-platform-of-the-future-muse/|مدیر فناوری متا: ایجنت‌های هوش مصنوعی پلتفرم آینده هستند
+https://startup360.ir/claude-widgets-iphone-future-apple-app-store/|ویجت‌های کلاد؛ چالشی تازه برای اپل و اپ‌استور

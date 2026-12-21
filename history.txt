@@ -6664,3 +6664,4 @@ https://www.zoomit.ir/pr/473501-melli-game-60fps-cloud-gaming/|بازی با ت�
 https://www.zoomit.ir/ai-articles/473561-microsoft-ai-ceo-uses-claude/|حتی رئیس تیم هوش مصنوعی مایکروسافت هم از کلاد استفاده می‌کند!
 https://www.zoomit.ir/ai-articles/473539-openai-eim1-unexpected-ai-behavior/|هوش مصنوعی اوپن‌ای‌آی به‌صورت خودسرانه ازدواج مجازی کرد و برای خودش «دختر» ساخت
 https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/|Earendil releases Pi Roam, an open-source agentic operating system
+https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/|OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.

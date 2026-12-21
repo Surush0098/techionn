@@ -6656,3 +6656,4 @@ https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-codi
 https://www.zoomit.ir/ai-articles/473467-mistral-5-flash-nano-released/|جنگ مدل‌های زبانی؛ Mistral AI در پلتفرم Arena رتبه اول را از OpenAI ربود
 https://www.zoomit.ir/ai-articles/473465-microsoft-copilot-growth-slows-sharply/|مایکروسافت حتی با اشتراک یک دلاری کوپایلت برای جذب مشتری به مشکل خورده است
 https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/|Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers
+https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/|Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million

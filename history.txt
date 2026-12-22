@@ -6692,3 +6692,4 @@ https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/|Nigeria’s fintec
 https://www.zoomit.ir/ai-articles/473643-meta-muse-agent-network-launched/|عامل‌های هوش مصنوعی متا حالا با یکدیگر صحبت می‌کنند
 https://www.zoomit.ir/iran-news/473626-damaged-knowledge-based-companies-reconstruction/|بازسازی ۱۲۰ شرکت دانش‌بنیان آسیب‌دیده از جنگ در اولویت؛ جزئیات سازوکار مالی دولت اعلام شد
 https://www.zoomit.ir/ai-articles/473551-google-antigravity-remote-agents-free/|خبر خوش برای برنامه‌نویسان؛ یکی از قابلیت‌های پولی آنتی‌گرویتی رایگان شد
+https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/|Cognition brings its AI coding agent Devin to iPhone and iPad

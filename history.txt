@@ -6680,3 +6680,4 @@ https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models
 https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models|Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models
 https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution|Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution
 https://www.zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks/|هشدار مدیرعامل مایکروسافت: هوش مصنوعی موازنه قدرت را به نفع هکرها تغییر می‌دهد
+https://yourstory.com/2026/12/gladful-healthy-kids-tiffin-food-startup|Beyond protein cookies: How Gladful found its market in children’s tiffin boxes

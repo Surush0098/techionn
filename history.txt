@@ -6682,3 +6682,4 @@ https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet
 https://www.zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks/|هشدار مدیرعامل مایکروسافت: هوش مصنوعی موازنه قدرت را به نفع هکرها تغییر می‌دهد
 https://yourstory.com/2026/12/gladful-healthy-kids-tiffin-food-startup|Beyond protein cookies: How Gladful found its market in children’s tiffin boxes
 https://yourstory.com/2026/12/why-csr-missing-piece-indias-deeptech-story4-10-surveyed-indian-households-faced-financial-fraud|Why CSR is the missing piece in India’s deeptech story; 4 in 10 surveyed Indian households faced financial fraud
+https://www.zoomit.ir/ai-articles/473594-claude-models-ai-research-restrictions/|مدل‌های جدید کلاد با محدودیت‌های جنجالی از راه رسیدند

@@ -2,29 +2,35 @@ name: News Bot Runner
 
 on:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '0 */2 * * *'  # هر ۲ ساعت
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# جلوگیری از اجرای هم‌زمان دو ران (علت push ناموفق و پست تکراری)
+concurrency:
+  group: techionn-bot
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
-      - uses: actions/checkout@v3
-      
+      - uses: actions/checkout@v4
+
       - run: |
           git config --global user.name "News Bot"
           git config --global user.email "bot@noreply.github.com"
-          
-      - uses: actions/setup-python@v4
+
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          
+
       - run: pip install -r requirements.txt
-      
+
       - env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}

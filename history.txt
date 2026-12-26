@@ -1,6 +1,3 @@
-https://www.eu-startups.com/2026/07/frances-skello-secures-e200-million-to-grow-its-ai-tools-for-frontline-workforce-management/|France’s Skello secures €200 million to grow its AI tools for frontline workforce management
-https://yourstory.com/2026/07/kunal-kapoor-launches-metago-doctor-led-metabolic-health-platform|Kunal Kapoor launches MetaGO, a doctor-led metabolic health platform
-https://yourstory.com/2026/07/naukri-launches-ai-recruitment-platform-india|Naukri launches an AI recruitment platform in India for smarter hiring
 https://yourstory.com/2026/07/suzuki-backed-next-bharat-ventures-announces-rs-2000-cr-impact-fund|Suzuki-backed Next Bharat Ventures announces Rs 2,000 Cr impact fund
 https://yourstory.com/2026/07/precision-hiring-ai-readiness-define-fy27-workforce-landscape|Precision hiring, AI readiness to define FY27 workforce landscape: report
 https://techcabal.com/2026/07/06/the-rise-crypto-backed-loans-in-africa/|Why African crypto startups are getting into the lending business
@@ -4998,3 +4995,6 @@ https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-i
 https://www.zoomit.ir/iran-news/473739-central-bank-crypto-broker-license-review/|پیشنهاد بانک مرکزی برای مجوز کارگزاری‌های رمزپول به کمیته تخصصی رفت
 https://www.zoomit.ir/cryptocurrency/473706-evernode-hacked-shutdown-relaunch-evr/|هک گسترده یک پروژه رمزارزی، توسعه‌دهندگان را به تعطیلی کامل شبکه وادار کرد
 https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/|CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group
+https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/|CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance
+https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/|Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus
+https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/|Why Bengaluru Draws Half Of India’s AI Startup Funding

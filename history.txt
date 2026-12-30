@@ -1,6 +1,3 @@
-https://venturebeat.com/technology/tencents-apache-licensed-hy3-takes-on-glm-5-2-at-half-the-size-and-wins-everywhere-except-coding|Tencent's Apache-licensed Hy3 takes on GLM-5.2 at half the size — and wins everywhere except coding
-https://venturebeat.com/orchestration/what-billions-of-ai-predictions-taught-expedia-before-the-age-of-ai-agents|What billions of AI predictions taught Expedia before the age of AI agents
-https://www.zoomit.ir/robotics-smart-machines/462523-uaw-union-general-motors-layoff-robots/|۵۰ ربات هوشمند، هزار کارگر یک شرکت خودروسازی را خانه‌نشین کردند
 https://www.zoomit.ir/business/462583-apple-broadcom-extend-chip-deal-2031/|اپل و برودکام همکاری در حوزه تراشه را تا سال ۲۰۳۱ تمدید کردند
 https://www.zoomit.ir/ai-articles/462522-ampera-unveils-3d-printed-thorium-nuclear-reactor-for-ai-data-centers/|تلاش برای حل بحران برق با راکتورهای هسته‌ای چاپ سه‌بعدی!
 https://techcrunch.com/2026/07/06/vercel-ceo-guillermo-rauch-on-the-fight-to-split-off-models-from-agents/|Vercel CEO Guillermo Rauch on the fight to split off models from agents
@@ -4998,3 +4995,6 @@ https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-s
 https://e27.co/your-ai-startup-should-be-paid-to-shut-up-20261217/|Your AI startup should be paid to shut up
 https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/|Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million
 https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/|German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic
+https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/|The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
+https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/|Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples
+https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/|Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026

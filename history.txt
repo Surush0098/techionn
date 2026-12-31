@@ -1,9 +1,3 @@
-https://www.zoomit.ir/business/462583-apple-broadcom-extend-chip-deal-2031/|اپل و برودکام همکاری در حوزه تراشه را تا سال ۲۰۳۱ تمدید کردند
-https://www.zoomit.ir/ai-articles/462522-ampera-unveils-3d-printed-thorium-nuclear-reactor-for-ai-data-centers/|تلاش برای حل بحران برق با راکتورهای هسته‌ای چاپ سه‌بعدی!
-https://techcrunch.com/2026/07/06/vercel-ceo-guillermo-rauch-on-the-fight-to-split-off-models-from-agents/|Vercel CEO Guillermo Rauch on the fight to split off models from agents
-https://techcrunch.com/2026/07/06/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/|Every major tech layoff in 2026 that has name-checked AI
-https://www.zoomit.ir/ai-articles/462589-spacex-trademarks-spacexai-satellite-ai/|نام تجاری «اسپیس‌ایکس‌ای‌آی» برای پروژه دیتاسنترهای فضایی ایلان ماسک ثبت شد
-https://www.zoomit.ir/security/462525-are-captchas-obsolete-in-the-age-of-ai/|نفس‌های پایانی «کپچا»؛ هوش مصنوعی به‌راحتی ابزارهای تشخیص هویت را به بازی می‌گیرد
 https://www.zoomit.ir/ai-articles/462524-why-western-labs-are-lagging-in-ai-video-models/|غول‌های فناوری آمریکا، از رقابت در بازار ویدیوهای هوش مصنوعی جا مانده‌اند؛ چرا؟
 https://venturebeat.com/technology/anthropics-new-j-lens-reveals-a-silent-workspace-inside-claude-that-mirrors-a-leading-theory-of-consciousness|Anthropic's new "J-lens" reveals a silent workspace inside Claude that mirrors a leading theory of consciousness
 https://techcrunch.com/2026/07/06/the-first-ai-run-ransomware-attack-still-needed-a-human/|The ‘first’ AI-run ransomware attack still needed a human
@@ -4998,3 +4992,9 @@ https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-
 https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/|The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
 https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/|Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples
 https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/|Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026
+https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/|The funding records broken by European startups in 2026
+https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/|Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology
+https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/|French MedTech IMPLANET secures about €4.1 million for working capital and international expansion
+https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/|Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests
+https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/|Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks
+https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/|Zoho Customer Records Copied After Hackers Breach Employee Accounts

@@ -1,7 +1,3 @@
-https://www.zoomit.ir/ai-articles/462524-why-western-labs-are-lagging-in-ai-video-models/|غول‌های فناوری آمریکا، از رقابت در بازار ویدیوهای هوش مصنوعی جا مانده‌اند؛ چرا؟
-https://venturebeat.com/technology/anthropics-new-j-lens-reveals-a-silent-workspace-inside-claude-that-mirrors-a-leading-theory-of-consciousness|Anthropic's new "J-lens" reveals a silent workspace inside Claude that mirrors a leading theory of consciousness
-https://techcrunch.com/2026/07/06/the-first-ai-run-ransomware-attack-still-needed-a-human/|The ‘first’ AI-run ransomware attack still needed a human
-https://techcrunch.com/2026/07/06/us-investors-will-soon-get-access-to-sk-hynix-another-memory-maker-riding-the-ai-boom/|US investors will soon get access to SK Hynix, another memory maker riding the AI boom
 https://yourstory.com/2026/07/ai-support-indias-vision-digitally-empowered-farming-ecosystem|How AI can power India's digitally-empowered farming ecosystem
 https://yourstory.com/2026/07/gabit-ai-powered-longevity-platform-precision-hiring-at-the-workplace|Gabit, an AI-powered longevity platform; Precision hiring at the workplace
 https://www.zoomit.ir/cryptocurrency/462606-us-strategic-bitcoin-reserve-formalized/|آمریکا روی صندوق «ذخایر استراتژیک بیت‌کوین» کار می‌کند
@@ -4998,3 +4994,7 @@ https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-m
 https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/|Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests
 https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/|Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks
 https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/|Zoho Customer Records Copied After Hackers Breach Employee Accounts
+https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/|Nearly 190 new unicorns were minted in 2026 — here they are
+https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/|Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)
+https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/|British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal
+https://techcabal.com/2026/12/31/angel-investors-africa-funding-landscape/|Why Africa’s startup funding system needs angel investors to take the first risk
